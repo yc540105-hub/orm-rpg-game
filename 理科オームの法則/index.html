@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡️オームの法則 RPG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>オームの法則 RPG - Lv.<span id="player-level">1</span></h1>
+    </header>
+
+    <div id="game-container">
+        <div id="combat-hud">
+            <div id="player-status">
+                <p>プレイヤー HP: <span id="player-hp-value">50</span>/<span id="player-max-hp">50</span></p>
+                <div class="hp-bar-container"><div id="player-hp-fill" class="hp-bar-fill"></div></div>
+            </div>
+            <div id="enemy-status">
+                <p><span id="enemy-name-text">ワットスライム</span> HP: <span id="enemy-hp-value">30</span>/<span id="enemy-max-hp">30</span></p>
+                <div class="hp-bar-container"><div id="enemy-hp-fill" class="hp-bar-fill"></div></div>
+            </div>
+            <p id="timer-display">残り時間: 10.0秒</p>
+        </div>
+
+        <div id="problem-area">
+            <svg id="circuit-svg" width="400" height="200" viewBox="0 0 400 200"></svg>
+        </div>
+
+        <div id="answer-area">
+            <input type="number" id="user-answer" placeholder="数値を入力">
+            <select id="answer-unit">
+                <option value="A">A</option>
+                <option value="V">V</option>
+                <option value="Ohm">Ω</option>
+            </select>
+            <button id="submit-answer">解答！</button>
+        </div>
+        
+        <p id="feedback-message"></p>
+
+        <button id="save-button">セーブ (Local Storage)</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
